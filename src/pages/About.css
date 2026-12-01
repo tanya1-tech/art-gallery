@@ -1,0 +1,55 @@
+.about {
+  min-height: calc(100vh - 70px);
+}
+
+.about-hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+  color: white;
+}
+
+.about-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.about-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.about-text h2 {
+  color: #1a1a2e;
+  margin-top: 2rem;
+}
+
+.about-text p {
+  line-height: 1.8;
+  color: #444;
+}
+
+.about-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 3rem;
+  padding: 2rem;
+  background: #f8f9fa;
+  border-radius: 12px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 2.5rem;
+  color: #667eea;
+  margin: 0;
+}
+
+.stat p {
+  color: #666;
+  margin: 0.5rem 0 0 0;
+}
